@@ -1,3 +1,9 @@
+![The Mathematics of Trust · Interactive foundations of cryptography](./docs/assets/readme-masthead.svg)
+
+A React and TypeScript project for exploring prime numbers, modular arithmetic, and the ideas behind cryptography.
+
+---
+
 # The Mathematics of Trust
 
 This project is an interactive website for exploring the mathematical concepts behind cryptography, such as prime numbers, modular arithmetic, and the algorithms that secure our digital world. The application is built with React, Vite, and TypeScript, and it features immersive visuals to bring these concepts to life.
